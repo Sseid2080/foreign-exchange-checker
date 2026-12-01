@@ -1,0 +1,183 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f2f5fa;
+    color: #172b4d;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+.header h1 {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.header h1 span {
+    color: #3979e8;
+}
+
+.header p {
+    color: #8793a5;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.converter {
+    width: 100%;
+    max-width: 490px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(30, 60, 100, 0.08);
+}
+
+.converter h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #8793a5;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.converter label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.converter input,
+.converter select {
+    width: 100%;
+    height: 50px;
+    padding: 0 13px;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.converter input:focus,
+.converter select:focus {
+    border-color: #3979e8;
+}
+
+.currency-container {
+    display: flex;
+    align-items: end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.currency-box {
+    flex: 1;
+    min-width: 0;
+}
+
+.swap-button {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 8px;
+    background: #eaf1ff;
+    color: #3979e8;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.swap-button:hover {
+    background: #dce8ff;
+}
+
+.convert-button {
+    width: 100%;
+    height: 52px;
+    margin-top: 28px;
+    background: #3979e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.convert-button:hover {
+    background: #2864ca;
+}
+
+.result {
+    margin-top: 24px;
+    padding: 20px;
+    background: #edf4ff;
+    border-radius: 10px;
+    text-align: center;
+    color: #75839a;
+    font-size: 14px;
+}
+
+.result h3 {
+    color: #3979e8;
+    font-size: 27px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.result small {
+    color: #75839a;
+}
+
+.error {
+    color: #d93030;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 45px 15px 20px;
+    color: #8793a5;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding-top: 35px;
+    }
+
+    .converter {
+        padding: 24px 18px;
+    }
+
+    .currency-container {
+        gap: 7px;
+    }
+
+    .swap-button {
+        width: 36px;
+    }
+}
